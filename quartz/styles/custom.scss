@@ -1,0 +1,21 @@
+@use "./variables.scss" as *;
+
+// put your custom CSS here!
+
+// Black-and-white theme: links have no colour, so underline them to keep them visible.
+article a.internal,
+article a.external {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+article a.internal:hover,
+article a.external:hover {
+  text-decoration-thickness: 2px;
+}
+
+// Hide the footer's "Created with Quartz" credit line (the plugin has no option for it).
+footer[data-quartz-component="Footer"] > p:not(.footer-message) {
+  display: none;
+}
