@@ -1,15 +1,15 @@
 {
-  "name": "@jackyzha0/quartz",
-  "description": "🌱 publish your digital garden and notes as a website",
+  "name": "garden",
+  "description": "Abhishek Shivale's knowledge garden: notes on distributed systems and thoughts on everything else.",
   "private": true,
   "version": "5.3.1",
   "type": "module",
-  "author": "jackyzha0 <j.zhao2k19@gmail.com>",
+  "author": "Abhishek Shivale (https://github.com/abhishek-shivale)",
   "license": "MIT",
-  "homepage": "https://quartz.jzhao.xyz",
+  "homepage": "https://garden.abhishek.win",
   "repository": {
     "type": "git",
-    "url": "https://github.com/jackyzha0/quartz.git"
+    "url": "https://github.com/abhishek-shivale/garden.git"
   },
   "scripts": {
     "quartz": "./quartz/bootstrap-cli.mjs",
@@ -25,12 +25,11 @@
     "node": ">=22.22"
   },
   "keywords": [
-    "site generator",
-    "ssg",
-    "digital-garden",
-    "markdown",
-    "blog",
-    "quartz"
+    "distributed systems",
+    "systems",
+    "knowledge garden",
+    "notes",
+    "abhishek shivale"
   ],
   "bin": {
     "quartz": "./quartz/bootstrap-cli.mjs"

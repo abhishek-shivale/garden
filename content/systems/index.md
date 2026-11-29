@@ -1,9 +1,9 @@
 ---
 title: Systems
-description: Everything i know about computers will be here.
+description: Notes on  systems and computers.
 ---
 
-Notes on consensus, replication, time and failure. Some come from papers, some from things that broke.
+Notes on consensus, replication, time, and failure. Some come from papers, some from things that broke.
 
 Questions I keep coming back to:
 

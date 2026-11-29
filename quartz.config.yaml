@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
   pageTitle: My Knowledge Garden
-  pageTitleSuffix: ""
+  pageTitleSuffix: " | My Knowledge Garden"
   enableSPA: true
   enablePopovers: true
   analytics:
