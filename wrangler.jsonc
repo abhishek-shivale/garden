@@ -1,0 +1,13 @@
+// Cloudflare Worker that serves the built Quartz site (the `public` folder) as static files.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "garden",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./public",
+    // Quartz writes /notes/foo as notes/foo.html; this serves it at /notes/foo.
+    "html_handling": "auto-trailing-slash",
+    // Quartz builds its own 404.html; serve it for missing pages.
+    "not_found_handling": "404-page"
+  }
+}
